@@ -4,6 +4,7 @@ These checks verify the reviewed local version, not publication approval or fact
 """
 import copy, hashlib, json, re, subprocess
 from pathlib import Path
+from check_records_20261128 import NEW_PAGES
 H=Path(__file__).resolve().parent
 def manifest():return json.loads((H/'editorial/reviews/2026-11-23-manifest.json').read_text())
 def original(path):
@@ -60,7 +61,7 @@ def main():
     assert feed.count('new-machines/')==1
     # Every unrelated article, author comment and record source stays exact.
     for p in (H/'pages').glob('*.json'):
-        if p.stem in record_manifest()['new_pages']:continue # exact current versions checked above
+        if p.stem in NEW_PAGES | set(record_manifest()['new_pages']):continue # exact current versions checked above
         if p.stem not in {'industry-news','new-machines'}:assert edition_bytes('pages/'+p.name)==original('pages/'+p.name),p.name
     for p in ['AGENTS.md','SECURITY.md','package.json','package-lock.json','.github/workflows/pages.yml']:
         assert (H.parents[1]/p).read_bytes()==subprocess.check_output(['git','show',pins['base']+':'+p],cwd=H),p

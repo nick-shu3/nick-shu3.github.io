@@ -259,6 +259,8 @@ def main():
         additions['record-jashinchan-20261025']='52aa4cb98b20218da9edd03f656176da02dafd4a4af70808ac43ccf5b261ca53'
         additions['daily-20261025']='304b00584ea4bcc714dfdbaf66fe039fa6b686ea91d82a80b1eaeb401bbcc0f2'
         additions['column-chatgpt-slot-log-failure']='90d54047d894a995cb05e9b442b7ce565bd2759b8fef6fdeed6f69acd0d662e0'
+        additions['daily-20261128']='ff66439d1550445c0bcf074ee4e26a61ea66e206df531e5abb8fe385c7eb2c74'
+        additions['record-god-20261128']='e79aa94ed154348fe5fb3b9be75106e1891446b0ae7847b5be173a6a73addc2b'
         if name in additions:
             if name=='record-tokyo-20261019':
                 # 2026-10-20 independently reviewed correction; retain original

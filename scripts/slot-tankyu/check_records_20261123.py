@@ -1,12 +1,13 @@
 """Check session scopes, funds transfer and preservation for the November 23 records."""
 import copy,hashlib,json,re,subprocess
 from pathlib import Path
+from check_records_20261128 import NEW_PAGES, previous_bytes as edition_bytes, main as check_current
 H=Path(__file__).resolve().parent
 ROOT=H.parents[1]
 def manifest():return json.loads((H/'editorial/reviews/2026-11-23-records-manifest.json').read_text())
 def original(path):return subprocess.check_output(['git','show',manifest()['base']+':scripts/slot-tankyu/'+path],cwd=H)
 def previous_bytes(path):
-    data=(H/path).read_bytes();m=manifest()
+    data=edition_bytes(path);m=manifest()
     if path not in m['files']:return data
     assert hashlib.sha256(data).hexdigest()==m['files'][path],path
     if path.startswith('pages/') and Path(path).stem in m['new_pages']:return data
@@ -17,14 +18,15 @@ def historical_latest():
 def main():
     from build import build
     from editorial_views import latest_feed,daily_list,pages
-    m=manifest();read=lambda p:json.loads((H/p).read_text())
-    for p,sha in m['files'].items():assert hashlib.sha256((H/p).read_bytes()).hexdigest()==sha,p
+    check_current()
+    m=manifest();read=lambda p:json.loads(edition_bytes(p))
+    for p,sha in m['files'].items():assert hashlib.sha256(edition_bytes(p)).hexdigest()==sha,p
     for p,sha in m['assets'].items():assert hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==sha,p
     assert len(m['assets'])==8
-    names=set(p.name for p in (H/'pages').glob('*.json'));oldnames=set(Path(p).name for p in subprocess.check_output(['git','ls-tree','--name-only',m['base']+':scripts/slot-tankyu/pages'],cwd=ROOT,text=True).splitlines())
+    names={p.name for p in (H/'pages').glob('*.json') if p.stem not in NEW_PAGES};oldnames=set(Path(p).name for p in subprocess.check_output(['git','ls-tree','--name-only',m['base']+':scripts/slot-tankyu/pages'],cwd=ROOT,text=True).splitlines())
     assert names-oldnames=={n+'.json' for n in m['new_pages']} and not oldnames-names
     for p in (H/'pages').glob('*.json'):
-        if p.stem not in m['new_pages'] and p.stem!='listing':assert p.read_bytes()==original('pages/'+p.name),p.name
+        if p.stem not in NEW_PAGES | set(m['new_pages']) and p.stem!='listing':assert p.read_bytes()==original('pages/'+p.name),p.name
     listing=read('pages/listing.json');prior=json.loads(original('pages/listing.json'));projected=copy.deepcopy(listing)
     assert listing['body'].count(m['listing_cards'])==1
     projected['body']=projected['body'].replace(m['listing_cards'],'');projected['updated']=prior['updated'];assert projected==prior
@@ -47,7 +49,7 @@ def main():
     assert 'god-kiseki/' in d['body'] and 'im-juggler/' in d['body']
     latest=latest_feed('docs/slot-tankyu/index.html')
     assert latest.count('<li>')==6 and latest.index('/god-kiseki/')<latest.index('/im-juggler/')
-    assert latest.count('実戦日：')==2 and '/records/2026-11-23/"' not in latest
+    assert latest.count('実戦日：')==3 and '/records/2026-11-23/"' not in latest
     all_dates=daily_list('docs/slot-tankyu/records/index.html');recent=daily_list('docs/slot-tankyu/index.html',3)
     assert '2026-11-23/' in all_dates and '2026-11-23/' in recent
     print('PASS: two machine records / one daily summary; transfer not double-counted; image/version pins and all prior articles retained')
