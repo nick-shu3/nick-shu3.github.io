@@ -3,6 +3,15 @@
   "same_day_order": "同日はデータ登録順。時刻や公開順を推定しない。",
   "entries": [
     {
+      "source": "record-god-20261128",
+      "anchor": "",
+      "date": "2026-11-28",
+      "date_kind": "内容更新日",
+      "group": "record-god-kiseki-20261128",
+      "category": "実戦",
+      "reason": "本人の実戦記録と掲載依頼による。"
+    },
+    {
       "source": "record-god-20261123",
       "anchor": "",
       "date": "2026-11-23",
