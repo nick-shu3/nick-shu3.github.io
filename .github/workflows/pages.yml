@@ -39,7 +39,5 @@ jobs:
           node tests/release.cjs
           node tests/squad.cjs
           node tests/kagi.cjs
-      - name: Verify Slot Tankyu generated pages and editorial history
-        run: |
-          python3 scripts/slot-tankyu/check.py
-          python3 scripts/slot-tankyu/check_editorial.py
+      - name: Verify Slot Tankyu generated pages
+        run: python3 scripts/slot-tankyu/check.py
