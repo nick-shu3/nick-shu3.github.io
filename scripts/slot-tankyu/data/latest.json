@@ -3,6 +3,33 @@
   "same_day_order": "同日はデータ登録順。時刻や公開順を推定しない。",
   "entries": [
     {
+      "source": "industry-news",
+      "anchor": "hokuto-gekitou-slot-type-test-20261126",
+      "date": "2026-11-30",
+      "date_kind": "内容更新日",
+      "group": "news-hokuto-gekitou-slot-type-test-20261126",
+      "category": "ニュース",
+      "reason": "業界ニュース11月30日号の内容更新日。メーカー公表日は記事に別記。"
+    },
+    {
+      "source": "industry-news",
+      "anchor": "dynam-h1-20261126",
+      "date": "2026-11-30",
+      "date_kind": "内容更新日",
+      "group": "news-dynam-h1-20261126",
+      "category": "ニュース",
+      "reason": "業界ニュース11月30日号の内容更新日。メーカー公表日は記事に別記。"
+    },
+    {
+      "source": "industry-news",
+      "anchor": "sengoku-koihime2-launch-20261127",
+      "date": "2026-11-30",
+      "date_kind": "内容更新日",
+      "group": "news-sengoku-koihime2-launch-20261127",
+      "category": "ニュース",
+      "reason": "業界ニュース11月30日号の内容更新日。メーカー公表日は記事に別記。"
+    },
+    {
       "source": "record-god-20261128",
       "anchor": "",
       "date": "2026-11-28",
