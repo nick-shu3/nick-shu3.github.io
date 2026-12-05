@@ -1,0 +1,9 @@
+# 12月5日更新の独立検証
+
+別実行担当 review_28 が、導入予定3機種とゼーガペインETR、デカハナ記事、777リーグ動画3件を出典と照合。恋姫の記号は公式サイト内で表記が混在するため、発売発表PDFと既存ニュースに合わせて「†」とした。動画本編は確認対象外。担当環境でYouTube本体は取得できず、公式・出演者による公開告知を照合。作成担当は3件とも公開oEmbedで回戦、前後編、投稿チャンネルを確認した。修正必須の指摘なし。
+
+対象版（SHA-256）：
+15e3e526be2173b1ecd85a948a924fd15baf58a13c0983b5240f6f99a6b30f24  scripts/slot-tankyu/data/new-machines.json
+9008ad0959d0d0fe57e9654bad6ffe39840430ce92908f03835c99f77dd9a204  scripts/slot-tankyu/data/industry-news.json
+c03d091683ff96a824b96ee2c9c4ce90c88e3146c8e3d9139e7ff04e55a61a75  scripts/slot-tankyu/data/league-4th.json
+375e06138f1f91ad65f25e11bc55addf433469381b4a412aeb3a3cd37553cf60  scripts/slot-tankyu/league_schedule.py

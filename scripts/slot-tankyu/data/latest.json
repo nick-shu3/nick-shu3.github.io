@@ -3,6 +3,66 @@
   "same_day_order": "同日はデータ登録順。時刻や公開順を推定しない。",
   "entries": [
     {
+      "source": "new-machines",
+      "anchor": "",
+      "date": "2026-12-05",
+      "date_kind": "内容更新日",
+      "group": "calendar-refresh",
+      "category": "新台情報",
+      "reason": "12月5日の導入予定の照合と新機種3件の追記。",
+      "history": [
+        {
+          "source": "new-machines",
+          "anchor": "",
+          "date": "2026-11-23",
+          "date_kind": "内容更新日",
+          "group": "calendar-refresh",
+          "category": "新台情報",
+          "reason": "日程資料の相違・P-WORLDへのアサルト掲載と月/納品時期の予告を追補。公開日ではない。",
+          "history": [
+            {
+              "source": "new-machines",
+              "anchor": "",
+              "date": "2026-11-09",
+              "date_kind": "内容更新日",
+              "group": "calendar-refresh",
+              "category": "新台情報",
+              "reason": "バジリスクⅣ・アサルトリリィ・ライザの公式月表記と日程資料を再照合。導入日配置は保持。",
+              "history": [
+                {
+                  "source": "new-machines",
+                  "anchor": "",
+                  "date": "2026-11-08",
+                  "date_kind": "内容更新日",
+                  "group": "calendar-refresh",
+                  "category": "新台情報",
+                  "reason": "11月8日版の日程資料を再照合し、メーカー発表のLB海スロ・2月8日予定を追加。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "industry-news",
+      "anchor": "dekahana-announcement-20261201",
+      "date": "2026-12-05",
+      "date_kind": "内容更新日",
+      "group": "news-dekahana-announcement-20261201",
+      "category": "ニュース",
+      "reason": "12月5日号でPV公開を紹介。"
+    },
+    {
+      "source": "league-4th",
+      "anchor": "",
+      "date": "2026-12-05",
+      "date_kind": "内容更新日",
+      "group": "league-schedule-refresh-20261205",
+      "category": "777リーグ",
+      "reason": "BLUE第4回戦前後編とRED第5回戦前編のリンク追加。"
+    },
+    {
       "source": "industry-news",
       "anchor": "hokuto-gekitou-slot-type-test-20261126",
       "date": "2026-11-30",
@@ -91,37 +151,6 @@
       "group": "news-sankyo-suntac-acquisition-20261119",
       "category": "ニュース",
       "reason": "11月23日号の原稿作成・内容確認日。発表日は本文に分離し、公開日として扱わない。"
-    },
-    {
-      "source": "new-machines",
-      "anchor": "",
-      "date": "2026-11-23",
-      "date_kind": "内容更新日",
-      "group": "calendar-refresh",
-      "category": "新台情報",
-      "reason": "日程資料の相違・P-WORLDへのアサルト掲載と月/納品時期の予告を追補。公開日ではない。",
-      "history": [
-        {
-          "source": "new-machines",
-          "anchor": "",
-          "date": "2026-11-09",
-          "date_kind": "内容更新日",
-          "group": "calendar-refresh",
-          "category": "新台情報",
-          "reason": "バジリスクⅣ・アサルトリリィ・ライザの公式月表記と日程資料を再照合。導入日配置は保持。",
-          "history": [
-            {
-              "source": "new-machines",
-              "anchor": "",
-              "date": "2026-11-08",
-              "date_kind": "内容更新日",
-              "group": "calendar-refresh",
-              "category": "新台情報",
-              "reason": "11月8日版の日程資料を再照合し、メーカー発表のLB海スロ・2月8日予定を追加。"
-            }
-          ]
-        }
-      ]
     },
     {
       "source": "industry-news",
