@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-05",
   "issues": [
     {
       "date": "2026-10-13",
@@ -544,6 +544,32 @@
               "kind": "業界報道",
               "label": "遊技日本・発売発表と導入予定",
               "url": "https://yugi-nippon.com/pachinko-new-machine/post-82217/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "articles": [
+        {
+          "id": "dekahana-announcement-20261201",
+          "category": "新機種",
+          "title": "スマート沖スロ デカハナ、ボーナストリガー「BOOST」を搭載",
+          "published_at": "2026-12-01",
+          "event_date": "PV公開：2026年12月1日／導入予定：2027年2月8日（日程資料による）",
+          "facts": "パイオニアの「スマート沖スロ デカハナ」のPV公開をDMMぱちタウンが12月1日に報じました。通常時のプレミアムBIGからボーナストリガー「BOOST」に入り、BOOST中のループ率は約92％と紹介されています。P-WORLDの機種情報では2月8日が導入予定日です。",
+          "analysis": "約92％はBOOSTに入った後のボーナスループ率です。通常時からの突入率と混同すると、遊び方や出玉の見え方が変わります。",
+          "sources": [
+            {
+              "kind": "公開報道",
+              "label": "DMMぱちタウン・PV公開とBOOST",
+              "url": "https://p-town.dmm.com/specials/5638"
+            },
+            {
+              "kind": "日程資料・機種情報",
+              "label": "P-WORLD・導入予定と機種仕様",
+              "url": "https://www.p-world.co.jp/machine/database/10624"
             }
           ]
         }

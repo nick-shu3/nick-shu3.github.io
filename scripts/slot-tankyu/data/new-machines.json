@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-23",
-  "source_updated_at": "2026-11-23",
+  "checked_at": "2026-12-05",
+  "source_updated_at": "2026-12-04",
   "machines": [
     {
       "date": "2026-10-19",
@@ -136,9 +136,9 @@
       "maker": "山佐ネクスト",
       "kind": "パチスロ",
       "schedule_url": "https://www.p-world.co.jp/database/machine/introduce_calendar.cgi?type=Pachi",
-      "official_url": "https://yamasa-next.co.jp/",
-      "verification": "製品掲載・発売発表確認／導入日は二次資料",
-      "checked_at": "2026-10-14"
+      "official_url": "https://www.yamasa-next.co.jp/slp",
+      "verification": "山佐ネクストの12月4日付公式案内で12月7日導入開始を確認。一部地域では日程が異なります。",
+      "checked_at": "2026-12-05"
     },
     {
       "date": "2026-12-07",
@@ -245,9 +245,39 @@
       "official_url": "https://www.sanyobussan.co.jp/products/LB-umislot/",
       "verification": "メーカーの11月6日付発表でトップ導入予定2027年2月8日を確認。各店舗の導入日は別。",
       "checked_at": "2026-11-08"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "スマスロ 戦国†恋姫2",
+      "maker": "オレンジ（藤商事グループ）",
+      "kind": "パチスロ",
+      "schedule_url": "https://1geki.jp/maker/fuji/",
+      "official_url": "https://www.fujimarukun.co.jp/products/machine/l_koihime2/sp/",
+      "verification": "公式機種ページで2月8日予定を確認。地域により異なります。",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "スマスロプレイボーイ Trigger Edition",
+      "maker": "山佐ネクスト",
+      "kind": "パチスロ",
+      "schedule_url": "https://www.p-world.co.jp/machine/database/10619",
+      "official_url": "https://www.yamasa-next.co.jp/",
+      "verification": "メーカーの製品公開を確認。2月8日は日程資料に基づく予定です。",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "スマート沖スロ デカハナ",
+      "maker": "パイオニア",
+      "kind": "パチスロ",
+      "schedule_url": "https://www.p-world.co.jp/machine/database/10624",
+      "official_url": null,
+      "verification": "2月8日は日程資料に基づく予定です。メーカー公式の具体日は未確認です。",
+      "checked_at": "2026-12-05"
     }
   ],
-  "schedule_review_note": "11月23日はツインエンジェル2の公式導入日と、バジリスクⅣ・アサルトリリィ・ライザ・モンキーターンREDの日程資料を再照合。ライザとモンキーは資料間の日付差を残しています。アリアはP-WORLD・遊技日本が1月12日、グリーンべるとが1月4日と掲載。以前確認した公式の1月中旬予定の原本は今回再取得していないため、具体日のカレンダー追加は保留しています。対象外の機種の確認日は保持し、店舗別の稼働実績を確認したものではありません。",
+  "schedule_review_note": "11月23日はツインエンジェル2の公式導入日と、バジリスクⅣ・アサルトリリィ・ライザ・モンキーターンREDの日程資料を再照合。ライザとモンキーは資料間の日付差を残しています。アリアはP-WORLD・遊技日本が1月12日、グリーンべるとが1月4日と掲載。以前確認した公式の1月中旬予定の原本は今回再取得していないため、具体日のカレンダー追加は保留しています。対象外の機種の確認日は保持し、店舗別の稼働実績を確認したものではありません。 12月5日追補：ゼーガペインETRの導入予定をメーカー公式で確認し、2月8日予定の3機種を追記。他機種の確認日は据え置き。",
   "announcements": [
     {
       "name": "スマスロ ゲッターマウス ブラザーズ",

@@ -45,6 +45,8 @@ def render(data, as_of=None):
         if row.get('video_url'):
             broadcast += '<br><a href="'+esc(row['video_url'])+'" target="_blank" rel="noopener noreferrer">動画を見る ↗</a>'
         if row.get('videos'):
+            if row['broadcast_date']:
+                broadcast = '前編公開：' + broadcast
             reviewed = datetime.date.fromisoformat(row['video_links_checked_at'])
             if reviewed > reference:
                 raise ValueError('Video review is in the future')
@@ -52,10 +54,12 @@ def render(data, as_of=None):
                 if video['label'] not in {'前編', '後編'} or not re.fullmatch(r'https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}', video['url']):
                     raise ValueError('Invalid battle video')
                 broadcast += '<br><a href="'+esc(video['url'])+'" target="_blank" rel="noopener noreferrer">'+esc(video['label'])+'を見る ↗</a>'
-            slug = row.get('watch_slug', '')
-            if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
-                raise ValueError('Invalid watch article slug')
-            broadcast += '<br><a href="../../watch/'+esc(slug)+'/">感想記事（ネタバレあり） →</a><br><small>動画リンク確認：'+date_label(reviewed)+'</small>'
+            if 'watch_slug' in row:
+                slug = row['watch_slug']
+                if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', slug):
+                    raise ValueError('Invalid watch article slug')
+                broadcast += '<br><a href="../../watch/'+esc(slug)+'/">感想記事（ネタバレあり） →</a>'
+            broadcast += '<br><small>動画リンク確認：'+date_label(reviewed)+'</small>'
         evidence = '<a href="'+esc(row['schedule_source'])+'">公式日程 ↗</a>'
         if row.get('evidence_url'):
             evidence += '<br><a href="'+esc(row['evidence_url'])+'">収録の確認元 ↗</a>'
@@ -150,7 +154,7 @@ def render(data, as_of=None):
     schedules=body[start:end];body=body[:start]+body[end:]
     insert=body.index('<section id="video-start">');body=body[:insert]+schedules+body[insert:]
     toc.append({'id':'sources','label':'表の見方・出典'})
-    return {'path':'docs/slot-tankyu/league/777league/index.html','type':'league','label':'777.LEAGUE / 4th 2026–2027','title':'777リーグ｜実戦日・終了状況・放送日一覧','short_title':'777リーグの日程','description':'777リーグ4thの2027年3月までの公式収録予定42件、終了状況、決起集会の動画リンク・公開確認状況を一覧で確認できます。','updated':max(data['checked_at'],data['video_checked_at'],data.get('video_reviewed_at',data['video_checked_at']),*(r.get('status_checked_at',data['checked_at']) for r in data['rows']),*(r.get('video_link_checked_at',data['video_checked_at']) for r in data['rallies'])),'status':'4thシーズン・非公式まとめ','breadcrumbs':[],'toc':toc,'body':body,'share_image':'share-league-4th.png','share_lines':['777リーグ 4th','実戦日・終了状況','放送・配信日一覧']}
+    return {'path':'docs/slot-tankyu/league/777league/index.html','type':'league','label':'777.LEAGUE / 4th 2026–2027','title':'777リーグ｜実戦日・終了状況・放送日一覧','short_title':'777リーグの日程','description':'777リーグ4thの2027年3月までの公式収録予定42件、終了状況、決起集会の動画リンク・公開確認状況を一覧で確認できます。','updated':max(data['checked_at'],data['video_checked_at'],data.get('video_reviewed_at',data['video_checked_at']),*(max(r.get('status_checked_at',data['checked_at']),r.get('video_links_checked_at',data['checked_at'])) for r in data['rows']),*(r.get('video_link_checked_at',data['video_checked_at']) for r in data['rallies'])),'status':'4thシーズン・非公式まとめ','breadcrumbs':[],'toc':toc,'body':body,'share_image':'share-league-4th.png','share_lines':['777リーグ 4th','実戦日・終了状況','放送・配信日一覧']}
 
 if __name__ == '__main__':
     data=json.loads((HERE/'data/league-4th.json').read_text())

@@ -144,8 +144,8 @@
       "round": "RED第5回戦",
       "venue": "マルハンメガシティ2000 蒲田 7",
       "status": "終了",
-      "broadcast_date": null,
-      "broadcast_status": "未確認",
+      "broadcast_date": "2026-12-03",
+      "broadcast_status": "公開確認",
       "video_url": null,
       "schedule_source": "https://p-gabu.jp/sc/666/777league/schedule/",
       "evidence_url": "https://www13.twstalker.com/usamiiin/status/2105979301388841064",
@@ -154,7 +154,14 @@
       "status_checked_at": "2026-10-14",
       "schedule_checked_at": "2026-10-26",
       "schedule_source_type": "official",
-      "previous_schedule_checked_at": "2026-10-21"
+      "previous_schedule_checked_at": "2026-10-21",
+      "videos": [
+        {
+          "label": "前編",
+          "url": "https://www.youtube.com/watch?v=apG4_o58yFQ"
+        }
+      ],
+      "video_links_checked_at": "2026-12-05"
     },
     {
       "date": "2026-10-05",
@@ -194,8 +201,8 @@
       "round": "BLUE第4回戦",
       "venue": "ダイナム石川松任店",
       "status": "終了",
-      "broadcast_date": null,
-      "broadcast_status": "未確認",
+      "broadcast_date": "2026-11-29",
+      "broadcast_status": "公開確認",
       "video_url": null,
       "schedule_source": "https://p-gabu.jp/sc/666/777league/schedule/",
       "evidence_url": "https://x.com/kurobara_kota/status/2110299274336735743",
@@ -217,7 +224,18 @@
         }
       ],
       "status_review_note": "2026年10月22日に原投稿の本文・投稿日を通常HTTP取得で確認。旧確認待ちの理由はstatus_historyに保持。",
-      "previous_schedule_checked_at": "2026-10-21"
+      "previous_schedule_checked_at": "2026-10-21",
+      "videos": [
+        {
+          "label": "前編",
+          "url": "https://www.youtube.com/watch?v=4N47Ulu0mNM"
+        },
+        {
+          "label": "後編",
+          "url": "https://www.youtube.com/watch?v=TehH4QYS9GY"
+        }
+      ],
+      "video_links_checked_at": "2026-12-05"
     },
     {
       "date": "2026-10-21",
@@ -956,6 +974,10 @@
     {
       "checked_at": "2026-11-08",
       "note": "BLUE第1回戦の前後編URLを公開済みの視聴メモと照合して日程表に接続。映像本編の再視聴・動画公開日時の原本確認は未実施。"
+    },
+    {
+      "checked_at": "2026-12-05",
+      "note": "BLUE第4回戦の前後編、RED第5回戦の前編を掲載。配信日は前編の公開日。"
     }
   ],
   "battle_video_confirmed_at": "2026-11-05"
