@@ -59,16 +59,13 @@ HTML・CSS・JavaScriptをGitHub Pagesで配信します。ゲーム・ツール
 | `docs/games/` | このリポジトリ内の4ゲーム |
 | `docs/tools/im-juggler-grape/` | ブドウシミュレーター |
 | `docs/slot-tankyu/` | スロ探究の生成済みHTMLと画像・CSS |
-| `scripts/slot-tankyu/pages/` | スロ探究の記事・ページの編集元JSON |
-| `scripts/slot-tankyu/templates/` | 機種ガイド・実戦記事・当日まとめの共通テンプレート |
-| `scripts/slot-tankyu/data/` | リーグ日程・新台予定・ニュースの編集元データ |
-| `scripts/slot-tankyu/*.py` | 静的ページの生成・整合性検査・共有画像生成 |
+| `scripts/slot-tankyu/release.json` | スロ探究の配信元コミットと公開ファイルのハッシュ |
 | `docs/security/` | 共通のスタンドアロン表示ガード |
 | `tests/` | セキュリティ・公開範囲・ゲームロジック等の検査 |
 | `scripts/scan-secrets.sh` | 固定バージョン・ダイジェスト照合済みGitleaksによる秘密情報検査 |
 | `.github/workflows/pages.yml` | PR・main更新・週次・手動の`verify`検査 |
 
-スロ探究は生成済みHTMLを直接編集せず、編集元JSONと共通レイアウトから再生成します。詳しい編集・画像基準は[スロ探究の共通テンプレート](scripts/slot-tankyu/README.md)を参照してください。
+スロ探究は独立リポジトリで編集・生成し、公開用ファイルを同期します。[スロ探究の配信手順](scripts/slot-tankyu/README.md)を参照してください。
 
 ## 開発環境と検査
 
@@ -93,16 +90,7 @@ node tests/hero.cjs
 node tests/grape.cjs
 ```
 
-勇者の個別検査は`tests/hero-*.cjs`も参照してください。スロ探究のデータ・記事を更新した場合は次の順で生成・検査します。
-
-```sh
-python3 scripts/slot-tankyu/league_schedule.py
-python3 scripts/slot-tankyu/news_calendar.py
-python3 scripts/slot-tankyu/build.py
-python3 scripts/slot-tankyu/check.py
-```
-
-リーグ・新台・ニュースのデータを変更していなければ、最後の2コマンドで記事を生成・検査できます。共有画像を変更したときは1200×630pxと文言の一致も確認します。
+勇者の個別検査は`tests/hero-*.cjs`も参照してください。スロ探究の配信PRでは `python3 scripts/slot-tankyu/verify-deployment.py` で配信一覧と全公開ファイルを照合します。編集元からの再生成・リンク・メタ情報の検査は独立リポジトリで実行します。
 
 コミット・Push前の秘密情報検査は省略しません。Linux x64では次を実行します。ネットワーク接続と`curl`・`sha256sum`・`tar`が必要です。
 

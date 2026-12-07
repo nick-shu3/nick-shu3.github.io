@@ -39,5 +39,5 @@ jobs:
           node tests/release.cjs
           node tests/squad.cjs
           node tests/kagi.cjs
-      - name: Verify Slot Tankyu generated pages
-        run: python3 scripts/slot-tankyu/check.py
+      - name: Verify Slot Tankyu deployment manifest
+        run: python3 scripts/slot-tankyu/verify-deployment.py
