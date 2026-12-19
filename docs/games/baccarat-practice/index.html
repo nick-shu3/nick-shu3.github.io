@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <link rel="stylesheet" href="../../security/standalone.css?v=1">
 <script src="../../security/standalone.js?v=1"></script>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <script src="game.js?v=1" defer></script>
 </head>
 <body>
@@ -38,7 +38,7 @@
   </section>
   <section class="squeeze" id="squeeze" aria-labelledby="squeeze-title" hidden>
     <h3 id="squeeze-title" aria-live="polite"></h3>
-    <p>辺や角から内側へドラッグ。指を離して別の辺から続けられます。</p>
+    <p>札を指でなぞってめくれます。どの辺や角からでも始められ、下のボタンでも少しずつめくれます。</p>
     <div class="squeeze-pad" id="squeeze-pad" aria-hidden="true">
       <div class="squeeze-card" id="squeeze-card">
         <div class="squeeze-face" id="squeeze-face">
@@ -96,7 +96,7 @@
   <details>
     <summary>遊び方と配当</summary>
     <p>プレイヤーとバンカーのうち、カードの合計の一の位が9に近い方を当てます。同点はタイです。Aは1、10・J・Q・Kは0。3枚目はルールに従って自動で配ります。</p>
-    <p>最初の4枚はプレイヤーとバンカーに交互に伏せて配り、先に開く側を選びます。賭けた側の札は自分でしぼれます。「相手側に先に開いてもらう」を選ぶと、相手の最初の2枚が続けて開きます。それ以外の相手札は「オープンを依頼」で1枚ずつ開きます。タイに賭けた場合は両方の札を依頼して開きます。</p>
+    <p>最初の4枚はプレイヤーとバンカーに交互に伏せて配り、先に開く側を選びます。賭けた側の札は自分でしぼれます。札を指やマウスでなぞると、なぞった分だけめくれます。「相手側に先に開いてもらう」を選ぶと、相手の最初の2枚が続けて開きます。それ以外の相手札は「オープンを依頼」で1枚ずつ開きます。タイに賭けた場合は両方の札を依頼して開きます。</p>
     <p>的中時は賭けチップに加えて表示された利益を受け取ります。タイのとき、プレイヤー・バンカーに賭けた分は戻ります。</p>
     <p>チップは架空です。入金・換金・賞品はありません。開始時に1,000チップ、カードは8デッキを使います。残りが6枚未満になったら次のラウンド前にシャッフルします。ページを開き直すと最初に戻ります。</p>
   </details>

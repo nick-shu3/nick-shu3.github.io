@@ -97,6 +97,13 @@ details p{margin:5px 0}
 /* Casts a shadow along the edge that the squeeze clip leaves on the card back. */
 .squeeze-shade{z-index:1;filter:drop-shadow(0 2px 2px #000d) drop-shadow(0 0 9px #0009)}
 .squeeze-back{z-index:1}
+/* Before the first peel: a turned-up corner and a pulsing label show that the card can be dragged.
+   The card's paper shows in the corner; the face (with its pips) stays hidden until is-peeking. */
+#squeeze-card{background:#fbf3dd}
+#squeeze-card:not(.is-peeking) .squeeze-back{clip-path:polygon(0 0,100% 0,100% calc(100% - 28px),calc(100% - 28px) 100%,0 100%)}
+#squeeze-card:not(.is-peeking) .squeeze-shade::before{content:"";position:absolute;right:0;bottom:0;width:28px;height:28px;z-index:2;clip-path:polygon(100% 0,0 100%,0 0);background:linear-gradient(135deg,#fffaf0 0%,#e9dab6 34%,#b9a37a 46%,#7d6a48 50%)}
+#squeeze-card:not(.is-peeking) .squeeze-shade::after{content:"なぞってめくる";position:absolute;z-index:2;left:50%;bottom:34px;transform:translateX(-50%);padding:3px 9px;border-radius:999px;background:#0b1613d9;border:1px solid #edca8699;color:var(--gold);font:700 11px/1.4 system-ui,sans-serif;white-space:nowrap;animation:squeeze-hint 1.8s ease-in-out infinite}
+@keyframes squeeze-hint{0%,100%{opacity:.75;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.07)}}
 .squeeze-back,.card.face-down{border:4px solid #f1e2b6;background:repeating-linear-gradient(45deg,#ffffff22 0 1px,transparent 1px 7px),repeating-linear-gradient(-45deg,#ffffff22 0 1px,transparent 1px 7px),#7c1f2c;box-shadow:inset 0 0 0 2px #4e1019,inset 0 0 0 5px #d4b879}
 .card.court-card{position:relative;display:block;overflow:hidden}
 .court-rank{position:absolute;z-index:1;top:5%;left:9%;font-size:clamp(11px,3vw,16px)}
