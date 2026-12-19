@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja" class="standalone-pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101719">
+<title>バカラ練習卓｜シュウ３のゲームと道具箱</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="stylesheet" href="../../security/standalone.css?v=1">
+<script src="../../security/standalone.js?v=1"></script>
+<link rel="stylesheet" href="style.css?v=1">
+<script src="game.js?v=1" defer></script>
+</head>
+<body>
+<noscript>このページはJavaScriptを有効にして、ブラウザで直接開いてください。</noscript>
+<main>
+<a class="catalog-link" href="../../../index.html">ゲームと道具箱に戻る</a>
+<header>
+  <h1>バカラ練習卓</h1>
+  <div class="balance">残り <strong id="balance">1,000</strong> チップ</div>
+</header>
+<section class="table" aria-label="バカラの卓">
+  <div class="hands">
+    <section class="hand" aria-labelledby="player-heading">
+      <h2 id="player-heading">プレイヤー</h2><p class="score" id="player-score">–</p><div class="cards" id="player-cards"></div>
+    </section>
+    <section class="hand" aria-labelledby="banker-heading">
+      <h2 id="banker-heading">バンカー</h2><p class="score" id="banker-score">–</p><div class="cards" id="banker-cards"></div>
+    </section>
+  </div>
+  <section class="squeeze" id="opening-panel" aria-labelledby="opening-title" hidden>
+    <h3 id="opening-title">どちらを先に開きますか？</h3>
+    <div class="squeeze-actions">
+      <button id="open-own">自分側を先に開く</button>
+      <button id="open-other">相手側に先に開いてもらう</button>
+    </div>
+  </section>
+  <section class="squeeze" id="squeeze" aria-labelledby="squeeze-title" hidden>
+    <h3 id="squeeze-title" aria-live="polite"></h3>
+    <p>辺や角から内側へドラッグ。指を離して別の辺から続けられます。</p>
+    <div class="squeeze-pad" id="squeeze-pad" aria-hidden="true">
+      <div class="squeeze-card" id="squeeze-card">
+        <div class="squeeze-face" id="squeeze-face">
+          <div class="squeeze-pips" id="squeeze-pips"></div>
+        </div>
+        <div class="squeeze-back"></div>
+      </div>
+    </div>
+    <div class="squeeze-actions">
+      <button id="peel-card">少しめくる</button>
+      <button id="open-card">全開する</button>
+    </div>
+  </section>
+  <section class="squeeze" id="request-panel" aria-labelledby="request-title" hidden>
+    <h3 id="request-title"></h3>
+    <p>オープンの依頼を待っています。</p>
+    <div class="request-preview" aria-hidden="true">
+      <div class="squeeze-card"><div class="squeeze-back"></div></div>
+    </div>
+    <div class="squeeze-actions">
+      <button id="request-open">オープンを依頼</button>
+    </div>
+  </section>
+  <div class="result" id="result" role="status">賭け先とチップを選んで、カードを配る</div>
+</section>
+<section class="controls" aria-label="ベット">
+  <div class="choices" role="group" aria-label="賭け先">
+    <button data-side="player" aria-pressed="true">プレイヤー<small>利益 1倍</small></button>
+    <button data-side="banker" aria-pressed="false">バンカー<small>利益 0.95倍</small></button>
+    <button data-side="tie" aria-pressed="false">タイ<small>利益 8倍</small></button>
+  </div>
+  <div class="stake">
+    <span>賭けチップ</span>
+    <div class="chips" role="group" aria-label="賭けチップ">
+      <button data-stake="10" aria-pressed="false">10</button>
+      <button data-stake="50" aria-pressed="true">50</button>
+      <button data-stake="100" aria-pressed="false">100</button>
+    </div>
+  </div>
+  <div class="mode">
+    <label><input type="checkbox" id="squeeze-mode" checked>自分のカードをしぼる</label>
+    <span id="mode-note">相手側はオープンを依頼</span>
+  </div>
+  <button class="deal" id="deal">50チップで配る</button>
+</section>
+<footer>
+  <h2 id="history-title">勝敗履歴（直近12回）</h2>
+  <p id="history-empty">まだ対戦していません</p>
+  <p class="history-key" id="history-key" hidden>
+    <span data-side="player">P プレイヤー</span>
+    <span data-side="banker">B バンカー</span>
+    <span data-side="tie">T タイ</span>
+  </p>
+  <ol class="history" id="history" aria-labelledby="history-title" hidden></ol>
+  <details>
+    <summary>遊び方と配当</summary>
+    <p>プレイヤーとバンカーのうち、カードの合計の一の位が9に近い方を当てます。同点はタイです。Aは1、10・J・Q・Kは0。3枚目はルールに従って自動で配ります。</p>
+    <p>最初の4枚はプレイヤーとバンカーに交互に伏せて配り、先に開く側を選びます。賭けた側の札は自分でしぼれます。「相手側に先に開いてもらう」を選ぶと、相手の最初の2枚が続けて開きます。それ以外の相手札は「オープンを依頼」で1枚ずつ開きます。タイに賭けた場合は両方の札を依頼して開きます。</p>
+    <p>的中時は賭けチップに加えて表示された利益を受け取ります。タイのとき、プレイヤー・バンカーに賭けた分は戻ります。</p>
+    <p>チップは架空です。入金・換金・賞品はありません。開始時に1,000チップ、カードは8デッキを使います。残りが6枚未満になったら次のラウンド前にシャッフルします。ページを開き直すと最初に戻ります。</p>
+  </details>
+  <button class="reset" id="reset">1,000チップでやり直す</button>
+</footer>
+</main>
+</body>
+</html>

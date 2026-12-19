@@ -13,6 +13,7 @@ PC・スマートフォンのブラウザで利用できます。各作品の制
 
 | 作品 | 内容 | 公開先 |
 | --- | --- | --- |
+| バカラ練習卓 | 架空チップで遊べる、しぼり付きのバカラ練習ゲーム | [遊ぶ](https://nick-shu3.github.io/docs/games/baccarat-practice/) |
 | カギとトビラ | 箱・鍵・扉を使うパズル。第1章は全10階、一手戻し対応 | [遊ぶ](https://nick-shu3.github.io/docs/games/kagi-to-tobira/) |
 | SQUAD FRONT | 援軍と武器を育てる防衛シューティング | [遊ぶ](https://nick-shu3.github.io/docs/games/squad-front/) |
 | ハチよけライン | 線を描いて蜂から守るお絵かき防衛。全5ステージ | [遊ぶ](https://nick-shu3.github.io/docs/games/hachiyoke-line/) |
@@ -56,7 +57,7 @@ HTML・CSS・JavaScriptをGitHub Pagesで配信します。ゲーム・ツール
 | `index.html` / `docs/index.html` | 作品集トップ。ルート版は`docs/`を参照するbaseタグ以外を同期 |
 | `docs/style.css` / `docs/catalog.js` | 作品集の表示・カテゴリ切り替え |
 | `docs/assets/` | 作品集の画像 |
-| `docs/games/` | このリポジトリ内の4ゲーム |
+| `docs/games/` | このリポジトリ内の5ゲーム |
 | `docs/tools/im-juggler-grape/` | ブドウシミュレーター |
 | `docs/slot-tankyu/` | スロ探究の生成済みHTMLと画像・CSS |
 | `scripts/slot-tankyu/release.json` | スロ探究の配信元コミットと公開ファイルのハッシュ |
