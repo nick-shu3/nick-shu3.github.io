@@ -142,7 +142,7 @@ function squeeze(card, hand, position, focus) {
   const pips = byId('squeeze-pips');
   const peel = byId('peel-card');
   const open = byId('open-card');
-  surface.classList.remove('is-peeking');
+  surface.classList.remove('is-peeking','has-peeked');
 
   byId('squeeze-title').textContent = names[hand] + 'の' + position + '枚目';
   face.classList.toggle('red','♥♦'.includes(card.symbol));
@@ -203,7 +203,10 @@ function squeeze(card, hand, position, focus) {
         (x*100).toFixed(3) + '% ' + (y*100).toFixed(3) + '%'
       ).join(',') + ')';
       back.style.webkitClipPath = back.style.clipPath = shape;
-      surface.classList.toggle('is-peeking',progress.some(amount => amount > 0));
+      const peeking = progress.some(amount => amount > 0);
+      surface.classList.toggle('is-peeking',peeking);
+      // Keep the squeeze hints off for this card once it has been peeled, even if the drag returns to zero.
+      if (peeking) surface.classList.add('has-peeked');
     }
 
     function moveGesture(x,y) {
