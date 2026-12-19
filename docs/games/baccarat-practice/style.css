@@ -56,10 +56,9 @@ button[aria-pressed=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px va
 /* History and footer */
 footer{margin-top:19px;display:grid;gap:11px;color:var(--muted)}
 footer h2{font-size:15px;margin:0}
-.history{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:0;padding:10px;min-width:0;max-width:100%;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
-.history>li,.history ol{display:contents}
-.history ol{list-style:none}
-.history-mark{display:grid;place-items:center;width:clamp(22px,6.5vw,30px);height:clamp(22px,6.5vw,30px);border-radius:50%;font-size:12px;font-weight:800;color:#10201b}
+.history{list-style:none;display:flex;align-items:flex-start;gap:6px;margin:0;padding:10px;min-width:0;overflow-x:auto;max-width:100%;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.history ol{list-style:none;display:grid;gap:5px;margin:0;padding:0}
+.history-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-size:12px;font-weight:800;color:#10201b}
 .history-mark[data-side=player]{background:var(--player);color:#10201b}
 .history-mark[data-side=banker]{background:var(--banker);color:#10201b}
 .history-mark[data-side=tie]{background:var(--tie);color:#10201b}
@@ -82,7 +81,8 @@ details p{margin:5px 0}
 #squeeze:not([hidden]),#request-panel:not([hidden]){display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"card title" "card text" "card actions";column-gap:14px;align-items:center;text-align:left}
 #squeeze h3,#request-panel h3{grid-area:title;align-self:end}
 #squeeze p,#request-panel p{grid-area:text;margin:2px 0 4px;line-height:1.5}
-#squeeze .squeeze-pad,#request-panel .request-preview{grid-area:card;margin:0;padding:6px}
+#squeeze .squeeze-pad,#request-panel .request-preview{grid-area:card;margin:-12px 0 -12px -12px}
+/* Keep the original 18px/14px drag margin around the card; the negative margin only pulls it into the panel padding. */
 #squeeze .squeeze-actions,#request-panel .squeeze-actions{grid-area:actions;align-self:start;flex-direction:column;justify-content:flex-start}
 .squeeze-pad{width:max-content;margin:0 auto;padding:14px 18px;touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab}
 .squeeze-pad:active{cursor:grabbing}
