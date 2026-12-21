@@ -108,7 +108,7 @@
     "docs/slot-tankyu/columns/kichijoji-juggler-20261103/index.html": "e526989b8e1ad78789ee6a1365f19d36f3bc370645a3bb5c58a9efa2332a0484",
     "docs/slot-tankyu/columns/osaka-umeda-20261025/index.html": "77c1fbac2b278c7f823e25fcd2cd21421531eeec346f5f9242d77fe56cb85b39",
     "docs/slot-tankyu/columns/umislot-bt-20261107/index.html": "6368f8491955c49008a44ccdcba7bbf78362984b2b39ae5ce999539cea0b20d6",
-    "docs/slot-tankyu/index.html": "2cf51e850580a126849a4e34c273b56d2906dd83a8c71931a75e9cf6b03a2d91",
+    "docs/slot-tankyu/index.html": "c418e137622edd045e2ed7cbd5f686982fedeadf3d61d974597208d177589d29",
     "docs/slot-tankyu/league/777league-results/index.html": "dd062bad07ca7a4f84d45479edbd5473158538f36faa539f3f1e099067b156d4",
     "docs/slot-tankyu/league/777league/index.html": "8e5a478fd5d609c00d7c0e4a82723554437529f5e949c6a4f80f2ccbb5a03c9e",
     "docs/slot-tankyu/machines/lycoris-recoil/index.html": "104902c14a2efffe44edd3cf680bcb327dc7bab7be9de7097e40bc5fe958ceb0",
@@ -116,8 +116,8 @@
     "docs/slot-tankyu/machines/shinuchi-yoshimune/index.html": "946a905f4247761a88d73cb99a84e55382d7ba50179286db72c57939f337673d",
     "docs/slot-tankyu/machines/takoslot/index.html": "395fbfa442db801891a9012bf7a67b93c6e2572b4ca9c00b72e8fed7af924f0a",
     "docs/slot-tankyu/machines/tokyo-ghoul/index.html": "4d3d5bf5b2f858721927946affa9377a48b00b344a86bd25fecb14d2e97a921e",
-    "docs/slot-tankyu/new-machines/index.html": "4c9f6b1fcb2be777a2c0cb04b2f26a23f68548e33e3698ed83d03118a4feb001",
-    "docs/slot-tankyu/news/index.html": "8d59dfe2cdc77911cb13414d7f383ad6e9dcf69000354b5ccb8e32b00e53d7b6",
+    "docs/slot-tankyu/new-machines/index.html": "845baaceab03549285745dd96a544bc2ec8854e77ca4ecd63a11c44b95667b05",
+    "docs/slot-tankyu/news/index.html": "c5a2de934bedea1674c008b957b772cf60f54e79a764e5128d300ee54ae30691",
     "docs/slot-tankyu/records/2025-03-02/index.html": "ed86ce7f4e6947b1fa29519cccc26c9e4d694bc5d07e0eb85ea67b6ff9a09e8c",
     "docs/slot-tankyu/records/2025-03-02/tokyo-ghoul/index.html": "26938ca53daccebd6a9549b937cc67fc6118107b3eeb2a37e95bbf1d891ba5dc",
     "docs/slot-tankyu/records/2026-10-12/index.html": "46097300ace8fb5261f00c782d73cc9d0a9912271810870ad42d11d2c109f71e",
@@ -160,6 +160,6 @@
     "docs/slot-tankyu/watch/takoslot-wasabi/index.html": "ad831e52f379b4ce32bdb068ad46176b97f60ff740a47a57f7f548b0f21e5508",
     "docs/slot-tankyu/watch/tengai-golden-manes-rally/index.html": "fbaf21a9c7a3e2323a9447035d645e1599d231c35c1bb3ec04e3b5dccc374cab"
   },
-  "source_commit": "4359e2df2c45a1ac034a0eb3a1a5f6818fa0e001",
+  "source_commit": "f70a5f2215c43e83bc2aba0d1b74a478abb986ec",
   "source_repository": "nick-shu3/slot-tankyu"
 }
