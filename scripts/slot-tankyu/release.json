@@ -103,8 +103,9 @@
     "docs/slot-tankyu/assets/share-watch-tengai-golden-manes.png": "58a22c482268984a7853fdf697ff83e007393c1f779a97ad3299449150cb578e",
     "docs/slot-tankyu/assets/share-watch.png": "bd3e9d23c77e2571600b4b7209811c5817f6216e3d77179b85ab3e6df37b7755",
     "docs/slot-tankyu/assets/shinuchi-flow.svg": "40f717b82a8559ea8c761ec3a827dd7be71e0d20c0c00f18ee5afea75c661c84",
+    "docs/slot-tankyu/columns/ad-guidelines-v4-20261226/index.html": "4e02495dcf667867caa8849d624309a24b78013dd5d3cd61a1af0263bfb848e7",
     "docs/slot-tankyu/columns/chatgpt-slot-log-failure/index.html": "e1fd2ef4c0337dbe3f960a558e75d6d835e250c998037f7a7b3ee0acfaa490bc",
-    "docs/slot-tankyu/columns/index.html": "89288ff9a081e2e3c2da8dc5a056fe843a7a63d03691143300023a392b87ab81",
+    "docs/slot-tankyu/columns/index.html": "aaef7a2aec5d171f37cf9e5880b808659f02d31c790890cef4c643ef5e43e8ec",
     "docs/slot-tankyu/columns/kichijoji-juggler-20261103/index.html": "e526989b8e1ad78789ee6a1365f19d36f3bc370645a3bb5c58a9efa2332a0484",
     "docs/slot-tankyu/columns/osaka-umeda-20261025/index.html": "77c1fbac2b278c7f823e25fcd2cd21421531eeec346f5f9242d77fe56cb85b39",
     "docs/slot-tankyu/columns/umislot-bt-20261107/index.html": "6368f8491955c49008a44ccdcba7bbf78362984b2b39ae5ce999539cea0b20d6",
@@ -160,6 +161,6 @@
     "docs/slot-tankyu/watch/takoslot-wasabi/index.html": "ad831e52f379b4ce32bdb068ad46176b97f60ff740a47a57f7f548b0f21e5508",
     "docs/slot-tankyu/watch/tengai-golden-manes-rally/index.html": "fbaf21a9c7a3e2323a9447035d645e1599d231c35c1bb3ec04e3b5dccc374cab"
   },
-  "source_commit": "f70a5f2215c43e83bc2aba0d1b74a478abb986ec",
+  "source_commit": "f788d4deccf25e2f5640339237aee0c52f159173",
   "source_repository": "nick-shu3/slot-tankyu"
 }
